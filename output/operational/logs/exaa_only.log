@@ -1,6 +1,6 @@
-started_at=2026-12-14T11:15:04.821499+01:00
+started_at=2026-12-15T11:16:25.466804+01:00
 command=C:\Users\mg8285\Documents\DA_Price_Forecasting_Pipeline_DE_LU-main\forecast\Scripts\python.exe run_pipeline.py --exaa-only
-Target: 2026-12-15T00:00:00+01:00
+Target: 2026-12-16T00:00:00+01:00
 Submitted point forecast: SQRA exaa_only, q=0.500
 Reference LEAR point run: exaa_only_d364
 SQRA configuration: exaa_only
@@ -8,22 +8,22 @@ Arena quantiles: 0.025, 0.25, 0.5, 0.75, 0.975
 Point runs: exaa_only_d56, exaa_only_d112, exaa_only_d364
 Updating prices_da.csv: 2026-11-21 through 2026-11-21
 WARNING: prices_da.csv remains incomplete for 96 timestamp(s) on delivery day(s): 2026-11-21
-Updating prices_exaa.csv: 2026-12-15 through 2026-12-15
-Point forecast exaa_only_d56: 2026-10-16..2026-12-15
-  2026-12-15  LARS  15.7s
-Point forecast exaa_only_d112: 2026-10-16..2026-12-15
-  2026-12-15  LARS  33.5s
-Point forecast exaa_only_d364: 2026-10-16..2026-12-15
-  2026-12-15  LassoCV  16.4s
-2026-12-15
+Updating prices_exaa.csv: 2026-12-16 through 2026-12-16
+Point forecast exaa_only_d56: 2026-10-17..2026-12-16
+  2026-12-16  LARS  36.7s
+Point forecast exaa_only_d112: 2026-10-17..2026-12-16
+  2026-12-16  LARS  61.5s
+Point forecast exaa_only_d364: 2026-10-17..2026-12-16
+  2026-12-16  LassoCV  37.1s
+2026-12-16
 Point payload: DA_Price_Forecasting_Pipeline_DE_LU-main\output\operational\payloads\exaa_only\2\latest.json
 Quantile payload: DA_Price_Forecasting_Pipeline_DE_LU-main\output\operational\payloads\exaa_only\8\latest.json
 Energy Arena point: submitting challenge 2 with up to 3 attempt(s), timeout=60s
-Energy Arena point: success: {'submission_id': 259574, 'submission_ids': [259574], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-14T10:17:15.213380Z'}
+Energy Arena point: success: {'submission_id': 262644, 'submission_ids': [262644], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-15T10:20:05.904782Z'}
 Energy Arena quantile: submitting challenge 8 with up to 3 attempt(s), timeout=60s
-Energy Arena quantile: success: {'submission_id': 259575, 'submission_ids': [259575], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-14T10:17:15.302971Z'}
+Energy Arena quantile: success: {'submission_id': 262645, 'submission_ids': [262645], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-15T10:20:06.182435Z'}
 {
-  "target_start": "2026-12-15T00:00:00+01:00",
+  "target_start": "2026-12-16T00:00:00+01:00",
   "point_model": "exaa_only:q0.500",
   "reference_lear_model": "exaa_only_d364",
   "sqra_model": "exaa_only",
@@ -31,24 +31,24 @@ Energy Arena quantile: success: {'submission_id': 259575, 'submission_ids': [259
   "quantile_payload": "DA_Price_Forecasting_Pipeline_DE_LU-main\\output\\operational\\payloads\\exaa_only\\8\\latest.json",
   "submissions": {
     "point": {
-      "submission_id": 259574,
+      "submission_id": 262644,
       "submission_ids": [
-        259574
+        262644
       ],
       "status": "pending",
       "message": "Submission stored and will be evaluated once realized prices are available.",
-      "submitted_at": "2026-12-14T10:17:15.213380Z"
+      "submitted_at": "2026-12-15T10:20:05.904782Z"
     },
     "quantile": {
-      "submission_id": 259575,
+      "submission_id": 262645,
       "submission_ids": [
-        259575
+        262645
       ],
       "status": "pending",
       "message": "Submission stored and will be evaluated once realized prices are available.",
-      "submitted_at": "2026-12-14T10:17:15.302971Z"
+      "submitted_at": "2026-12-15T10:20:06.182435Z"
     }
   }
 }
-completed_at=2026-12-14T11:17:15.330230+01:00
+completed_at=2026-12-15T11:20:06.261293+01:00
 status=success
