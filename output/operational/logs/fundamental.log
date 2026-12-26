@@ -1,6 +1,6 @@
-started_at=2026-12-25T10:30:19.713981+01:00
+started_at=2026-12-26T10:30:13.112650+01:00
 command=C:\Users\mg8285\Documents\DA_Price_Forecasting_Pipeline_DE_LU-main\forecast\Scripts\python.exe run_pipeline.py --fundamental
-Target: 2026-12-26T00:00:00+01:00
+Target: 2026-12-27T00:00:00+01:00
 Submitted point forecast: SQRA dwd_fundamental, q=0.500
 Reference LEAR point run: dwd_d56_c5_fundamental
 SQRA configuration: dwd_fundamental
@@ -10,23 +10,25 @@ DWD verification/download attempt 1 failed: 404 Client Error: Not Found for url:
 DWD verification/download attempt 2 failed: 404 Client Error: Not Found for url: https://opendata.dwd.de/weather/nwp/icon-d2/grib/06/u_10m/; retrying in 60s
 DWD verification/download attempt 3 failed: 404 Client Error: Not Found for url: https://opendata.dwd.de/weather/nwp/icon-d2/grib/06/u_10m/; retrying in 60s
 DWD verification/download attempt 4 failed: 404 Client Error: Not Found for url: https://opendata.dwd.de/weather/nwp/icon-d2/grib/06/u_10m/; retrying in 60s
-WARNING: target-day DWD data prevented the normal Fundamental pipeline (RuntimeError: DWD run 2026-12-25 06 failed after 5 attempts: 404 Client Error: Not Found for url: https://opendata.dwd.de/weather/nwp/icon-d2/grib/06/u_10m/).
-Updating prices_da.csv: 2026-12-19 through 2026-12-25
-Using operational point fallback persistence_d1_dwd_fallback, sourced from 2026-12-25.
+WARNING: target-day DWD data prevented the normal Fundamental pipeline (RuntimeError: DWD run 2026-12-26 06 failed after 5 attempts: 404 Client Error: Not Found for url: https://opendata.dwd.de/weather/nwp/icon-d2/grib/06/u_10m/).
+Updating prices_da.csv: 2026-12-26 through 2026-12-26
+ENTSO-E prices attempt 1 failed: HTTPError: 599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A82H&out_Domain=10Y1001A1001A82H&offset=100&contract_MarketAgreement.type=A01&classificationSequence_AttributeInstanceComponent.position=1&securityToken=27e78a77-d183-4d42-a5cd-5a5024ae95be&periodStart=202612242300&periodEnd=202612272300; retrying in 300 seconds
+Updating prices_da.csv: 2026-12-26 through 2026-12-26
+Using operational point fallback persistence_d1_dwd_fallback, sourced from 2026-12-26.
 Using operational quantile fallback pooled_residual_persistence_d1_dwd_fallback: 60 complete days, 5760 residuals.
 Point fallback payload: DA_Price_Forecasting_Pipeline_DE_LU-main\output\operational\payloads\default\2\latest.json
 Quantile fallback payload: DA_Price_Forecasting_Pipeline_DE_LU-main\output\operational\payloads\default\8\latest.json
 Energy Arena point fallback: submitting challenge 2 with up to 3 attempt(s), timeout=60s
-Energy Arena point fallback: success: {'submission_id': 296061, 'submission_ids': [296061], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-25T09:34:33.394876Z'}
+Energy Arena point fallback: success: {'submission_id': 299732, 'submission_ids': [299732], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-26T09:39:36.607042Z'}
 Energy Arena quantile fallback: submitting challenge 8 with up to 3 attempt(s), timeout=60s
-Energy Arena quantile fallback: success: {'submission_id': 296062, 'submission_ids': [296062], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-25T09:34:33.512025Z'}
+Energy Arena quantile fallback: success: {'submission_id': 299733, 'submission_ids': [299733], 'status': 'pending', 'message': 'Submission stored and will be evaluated once realized prices are available.', 'submitted_at': '2026-12-26T09:39:36.698833Z'}
 {
-  "target_start": "2026-12-26T00:00:00+01:00",
+  "target_start": "2026-12-27T00:00:00+01:00",
   "fallback": true,
-  "fallback_reason": "RuntimeError: DWD run 2026-12-25 06 failed after 5 attempts: 404 Client Error: Not Found for url: https://opendata.dwd.de/weather/nwp/icon-d2/grib/06/u_10m/",
+  "fallback_reason": "RuntimeError: DWD run 2026-12-26 06 failed after 5 attempts: 404 Client Error: Not Found for url: https://opendata.dwd.de/weather/nwp/icon-d2/grib/06/u_10m/",
   "fallback_context": "target-day DWD data",
   "point_model": "persistence_d1_dwd_fallback",
-  "persistence_source_date": "2026-12-25",
+  "persistence_source_date": "2026-12-26",
   "quantile_model": "pooled_residual_persistence_d1_dwd_fallback",
   "quantile_fallback": {
     "method": "pooled_empirical_persistence_residuals",
@@ -35,8 +37,8 @@ Energy Arena quantile fallback: success: {'submission_id': 296062, 'submission_i
     "minimum_complete_days": 14,
     "complete_calibration_days": 60,
     "calibration_observations": 5760,
-    "calibration_start": "2026-10-27",
-    "calibration_end": "2026-12-25",
+    "calibration_start": "2026-10-28",
+    "calibration_end": "2026-12-26",
     "target_excluded_from_calibration": true,
     "median_centered": true,
     "quantiles": [
@@ -55,24 +57,24 @@ Energy Arena quantile fallback: success: {'submission_id': 296062, 'submission_i
   "model_histories_updated": false,
   "submissions": {
     "point": {
-      "submission_id": 296061,
+      "submission_id": 299732,
       "submission_ids": [
-        296061
+        299732
       ],
       "status": "pending",
       "message": "Submission stored and will be evaluated once realized prices are available.",
-      "submitted_at": "2026-12-25T09:34:33.394876Z"
+      "submitted_at": "2026-12-26T09:39:36.607042Z"
     },
     "quantile": {
-      "submission_id": 296062,
+      "submission_id": 299733,
       "submission_ids": [
-        296062
+        299733
       ],
       "status": "pending",
       "message": "Submission stored and will be evaluated once realized prices are available.",
-      "submitted_at": "2026-12-25T09:34:33.512025Z"
+      "submitted_at": "2026-12-26T09:39:36.698833Z"
     }
   }
 }
-completed_at=2026-12-25T10:34:33.537562+01:00
+completed_at=2026-12-26T10:39:36.732499+01:00
 status=success
